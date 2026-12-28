@@ -379,7 +379,7 @@
     "meta": {
         "name": "TA-nextron_thor_cloud_for_splunk",
         "restRoot": "TA_nextron_thor_cloud_for_splunk",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "displayName": "Nextron THOR Cloud Compromise Scan Add-on for Splunk",
         "schemaVersion": "0.0.10",
         "supportedThemes": [
